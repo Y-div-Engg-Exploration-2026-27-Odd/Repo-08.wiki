@@ -61,7 +61,8 @@ SL.NO | NAME | ROLL NO. | USN | EMAIL
 -- | -- | -- | -- | --
 1 | ARJUN MADARKHANDI | 2527 | 01FE26BCV028 | 01fe26bcv028@kletech.ac.in
 2 | UMAIR SHAIKH | 2529 | 01fe26bcv035 | 01fe26bcv035@kletech.ac.in
-3 |   |   |   |  
+3 | PRUTHVI RAJ STHAVARAMATH     |  2531    |01fe26bcv045@kletech.ac.in
+   |  
 4 |   |   |   |  
   |   |   |   |  
 
